@@ -1,0 +1,9 @@
+Welcome to the global_geocodes wiki!
+
+This project is aimed to solve a problem before it becomes one.  Effectively most nations have a geocoding system in place.  In the US its FIPS, in the EU it's NUTS.  For each country these systems go down the the municipality level.  When dealing with big data sets these codes make life easier because they allow for a quick match key, and you don't have to worry about alternate spellings, formatting errors, or abbreviations.  For example St. Louis, St Louis, Saint Louis, or SaintLouis are all ways that you might express the name for the city of Saint Louis.  Most database systems will not connect alternate formats.  This requires you to process your data to ensure that everything matches up, and honestly that's a real pain and time suck.
+
+Unfortunately national systems don't have a means by which they refer to different codes.  As such, this system will operate two identification tools.  A 9 digit trinomial and an alpha numeric system.
+
+The alpha numeric system will build directly on ISO Standard 3166 its first subdivision level.  So for example, AF-BDS is Afghanistan, Badakhshan Province as represented by the ISO 3166 standard.  However there is no means by which to denote anything at the district level so you can't really code out the Arghanj Khwa District in Badakhshan Province.  The goal of this project is to create a standard that fixes that.  Because it is alphabetically the first district, in (alphabetically) the first province, of the (alphabetically) first country, it would receive the numeric trinomial 001001001.  Similarly, the alpha numeric notation would be AF-BDS-001. 
+
+Our goal is that this will eventually be expanded into the ISO 3166.  Ideally numeric 3rd level designations will come from existing systems. 
